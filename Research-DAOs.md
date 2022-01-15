@@ -1,4 +1,4 @@
-# Welcome!
+## Welcome!
 
 Our goal is to understand ecosystem data coordination, learning from experimental research DAOs to map the value flows.
 
